@@ -11,3 +11,8 @@ Read AI_POLICY.md, CONTRIBUTING.md and the README before changing files. Follow 
 
 ## Project-specific constraints
 Preserve realm compatibility and distinguish live on-chain data from demo data. Never submit on-chain transactions without approval.
+
+## AI governance and scope
+Follow the [AI contribution policy](AI_POLICY.md). Human authorization, review and validation are required. Stay within approved scope.
+## Build and test commands
+No browser build step. Run `node --test test/js/*.test.mjs` and `(cd realm && gno test .)`. Preserve existing CI. Never submit live transactions without approval.
